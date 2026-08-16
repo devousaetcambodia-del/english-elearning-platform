@@ -1,0 +1,91 @@
+/* ======================
+   GOOGLE FONTS (must be first)
+   ====================== */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap');
+
+/* ======================
+   TAILWIND
+   ====================== */
+@import "tailwindcss";
+
+/* ======================
+   DESIGN TOKENS
+   ====================== */
+:root {
+  /* Brand Colors */
+  --color-primary: #0f766e;          /* Deep Teal */
+  --color-primary-light: #0d9488;    /* Lighter Teal */
+  --color-primary-dark: #0d5c56;
+  --color-accent: #f97316;           /* Warm Orange */
+  --color-accent-hover: #ea580c;
+
+  /* Neutrals */
+  --color-ink: #0f172a;              /* Almost black */
+  --color-text: #334155;             /* Body text */
+  --color-muted: #64748b;            /* Muted text */
+  --color-border: #e2e8f0;
+  --color-bg: #f8fafc;               /* Page background */
+  --color-card: #ffffff;
+
+  /* Typography */
+  --font-display: "Manrope", system-ui, sans-serif;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.05);
+}
+
+/* ======================
+   BASE STYLES
+   ====================== */
+body {
+  font-family: var(--font-display);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+/* ======================
+   REUSABLE UTILITY CLASSES
+   ====================== */
+
+/* Primary Button */
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-6 py-3 
+         bg-teal-700 hover:bg-teal-800 text-white font-semibold 
+         rounded-xl transition-all duration-200 
+         shadow-md hover:shadow-lg active:scale-[0.98];
+}
+
+/* Accent Button (Warm) */
+.btn-accent {
+  @apply inline-flex items-center justify-center gap-2 px-6 py-3 
+         bg-orange-500 hover:bg-orange-600 text-white font-semibold 
+         rounded-xl transition-all duration-200 
+         shadow-md hover:shadow-lg active:scale-[0.98];
+}
+
+/* Secondary / Outline Button */
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 px-6 py-3 
+         border-2 border-teal-700 text-teal-700 hover:bg-teal-50 
+         font-semibold rounded-xl transition-all duration-200;
+}
+
+/* Card Style */
+.card {
+  @apply bg-white rounded-2xl border border-slate-100 
+         shadow-md hover:shadow-lg transition-shadow duration-300;
+}
+
+/* Section container */
+.section-container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
